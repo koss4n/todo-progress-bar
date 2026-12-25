@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tally</string>
+    <string name="widget_name">Today\'s progress</string>
+    <string name="widget_description">Shows how much of today is finished</string>
+</resources>

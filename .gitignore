@@ -1,0 +1,6 @@
+*.keystore
+signing.properties
+*.apk
+*.zip
+build/
+shots/
